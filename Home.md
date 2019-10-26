@@ -15,7 +15,7 @@ Step 4
 ![](https://github.com/wannapay/wannapay/blob/master/doc/windows/04.png)
 
 Step 5
-V(https://github.com/wannapay/wannapay/blob/master/doc/windows/05.png)
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/05.png)
 
 Step 6
 ![](https://github.com/wannapay/wannapay/blob/master/doc/windows/06.png)
