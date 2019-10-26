@@ -1,5 +1,8 @@
 Welcome to the wannapay wiki!
 
+[Windows 64bit Binary Download](https://github.com/wannapay/wannapay_release/blob/master/binary/wannapay_windows_64bit.zip)
+
+
 End User Doc for Windows:
 
 Step 1
