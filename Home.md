@@ -1,6 +1,6 @@
 Welcome to the wannapay wiki!
 
-Doc for Windows:
+End User Doc for Windows:
 
 Step 1
 ![](https://github.com/wannapay/wannapay/blob/master/doc/windows/01.png)
