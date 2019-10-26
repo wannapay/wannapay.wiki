@@ -12,25 +12,26 @@ Step 3
 ![](https://github.com/wannapay/wannapay/blob/master/doc/windows/03.png)
 
 Step 4
-https://github.com/wannapay/wannapay/blob/master/doc/windows/04.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/04.png)
 
 Step 5
-https://github.com/wannapay/wannapay/blob/master/doc/windows/05.png
+V(https://github.com/wannapay/wannapay/blob/master/doc/windows/05.png)
 
 Step 6
-https://github.com/wannapay/wannapay/blob/master/doc/windows/06.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/06.png)
 
 Step 7
-https://github.com/wannapay/wannapay/blob/master/doc/windows/07.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/07.png)
 
 Step 8
-https://github.com/wannapay/wannapay/blob/master/doc/windows/08.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/08.png)
 
 Step 9
-https://github.com/wannapay/wannapay/blob/master/doc/windows/09.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/09.png)
+
 
 Step 10
-https://github.com/wannapay/wannapay/blob/master/doc/windows/10.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/10.png)
 
 Step 11
-https://github.com/wannapay/wannapay/blob/master/doc/windows/11.png
+![](https://github.com/wannapay/wannapay/blob/master/doc/windows/11.png)
