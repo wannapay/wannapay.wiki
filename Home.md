@@ -1,5 +1,5 @@
 Welcome to the wannapay wiki!
-
+![](https://github.com/wannapay/wannapay/blob/master/doc/hkgrevolt.png)
 [Windows 64bit Binary Download](https://github.com/wannapay/wannapay_release/blob/master/binary/wannapay_windows_64bit.zip)
 
 sha256 a6e9852f652d465be0c84b5065057f415eae19034b5d4115468ad4920b1036fc
